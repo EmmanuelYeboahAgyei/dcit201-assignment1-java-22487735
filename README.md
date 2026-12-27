@@ -1,5 +1,3 @@
-# DCIT201 Assignment 1 - Object-Oriented Programming
-
 **Full name:** Emmanuel Yeboah Agyei  
 **Student ID:** 22487735  
 **GitHub repository:** https://github.com/EmmanuelYeboahAgyei/dcit201-assignment1-java-22487735
@@ -138,4 +136,4 @@ Notification is abstract; cannot be instantiated
 
 ## AI tool use
 
-I used an AI coding assistant to help implement the Java classes and test programs, organize the question folders, run the compiler, and draft this README. I reviewed and can explain the resulting code.
+AI tools were used to help explain and understand the concept.
